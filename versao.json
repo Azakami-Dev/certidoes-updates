@@ -1,7 +1,7 @@
 {
- "versao": "1.5.1",
- "arquivo": "InstalarCertidoes-1.5.1.exe",
- "sha256": "4ab5edbb67a95a9f3fa03dcbb04f54858b3989927a57d35be2a4a324c1e318d0",
- "tamanho": 51235925,
- "notas": "- O PDF baixado no navegador é movido para a pasta do cliente, sem deixar cópia em Downloads, e aparece \"já está na pasta\".\n- RESUMO mostra também as certidões que já estavam na pasta de antes."
+ "versao": "1.5.2",
+ "arquivo": "InstalarCertidoes-1.5.2.exe",
+ "sha256": "e41d12424fccb781d66ad8ab9d38ed55f191c2633b6bb784c4524ada07976365",
+ "tamanho": 51242692,
+ "notas": "- Mais leve: os enfeites e a gatinha param quando o programa fica atrás de outra janela, e gastam bem menos quando ele está em uso.\n- Se o programa cair ou for encerrado à força, o Windows fecha junto o navegador que ele abriu escondido.\n- TRF4: depois de guardar as duas certidões, o programa fecha as abas do site que ele abriu no navegador comum."
 }
