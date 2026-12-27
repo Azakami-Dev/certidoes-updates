@@ -1,7 +1,7 @@
 {
- "versao": "1.4.4",
- "arquivo": "InstalarCertidoes-1.4.4.exe",
- "sha256": "e5d62e88c0967d1dafa7003a5e00f2e146075b73e532a1d4e6a3936dd52da341",
- "tamanho": 51245286,
- "notas": "- TRF4: a ajuda fica fixa dentro do programa. Por cima do navegador aparece uma janelinha, que dá para arrastar.\n- Procura o PDF também nas pastas do Chrome, do Edge e do IDM. Cópia repetida é ignorada, e a ordem das certidões não importa.\n- Quando a certidão sai, apaga o comprovante antigo \"NAO LIBERADA\" dela."
+ "versao": "1.5.0",
+ "arquivo": "InstalarCertidoes-1.5.0.exe",
+ "sha256": "61c3243ed472396e2dd885dace394a39e907c2cac2a8ff2c3413e2fe6934701b",
+ "tamanho": 51231760,
+ "notas": "- TRF4: o site abre no navegador comum e o programa preenche sozinho o CPF, a data e o tipo. A pessoa marca a caixinha, clica em\n  Gerar e em Visualizar; o PDF vai para a pasta sozinho e a próxima já abre preenchida.\n- Ajuda enxuta: um recado curto e poucos botões. Copiar só aparece se não der para preencher."
 }
