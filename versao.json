@@ -1,7 +1,7 @@
 {
- "versao": "1.4.2",
- "arquivo": "InstalarCertidoes-1.4.2.exe",
- "sha256": "27b3321e0665f425493b003ab46e657a7bb45386c0699ad6ce5255022daed115",
- "tamanho": 51244072,
- "notas": "- TRF4: o site recusa janela controlada por programa. Agora ele abre no navegador comum, com um painel que copia o CPF e a data,\n  e o programa acha o PDF salvo, confere se é do cliente e do tipo certo e guarda na pasta. O TJRS sai sozinho ao mesmo tempo.\n- Botão \"Fazer no meu navegador\" quando outro site com verificação falha, como a Receita.\n- Verificação recusada não aparece mais como \"o site não liberou\"."
+ "versao": "1.4.3",
+ "arquivo": "InstalarCertidoes-1.4.3.exe",
+ "sha256": "e8d6244e15b585beb7dee666286a406195a3f3d46b4a359eab3efe589337d07d",
+ "tamanho": 51232076,
+ "notas": "- Receita: reconhece o aviso \"Não foi possível concluir a ação para o contribuinte informado\", tenta mais uma vez sozinho e, se\n  repetir, explica o que pode ser e guarda a tela do site como comprovante."
 }
