@@ -1,7 +1,7 @@
 {
- "versao": "1.5.0",
- "arquivo": "InstalarCertidoes-1.5.0.exe",
- "sha256": "61c3243ed472396e2dd885dace394a39e907c2cac2a8ff2c3413e2fe6934701b",
- "tamanho": 51231760,
- "notas": "- TRF4: o site abre no navegador comum e o programa preenche sozinho o CPF, a data e o tipo. A pessoa marca a caixinha, clica em\n  Gerar e em Visualizar; o PDF vai para a pasta sozinho e a próxima já abre preenchida.\n- Ajuda enxuta: um recado curto e poucos botões. Copiar só aparece se não der para preencher."
+ "versao": "1.5.1",
+ "arquivo": "InstalarCertidoes-1.5.1.exe",
+ "sha256": "4ab5edbb67a95a9f3fa03dcbb04f54858b3989927a57d35be2a4a324c1e318d0",
+ "tamanho": 51235925,
+ "notas": "- O PDF baixado no navegador é movido para a pasta do cliente, sem deixar cópia em Downloads, e aparece \"já está na pasta\".\n- RESUMO mostra também as certidões que já estavam na pasta de antes."
 }
