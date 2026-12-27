@@ -1,0 +1,7 @@
+{
+ "versao": "1.4.1",
+ "arquivo": "InstalarCertidoes-1.4.1.exe",
+ "sha256": "928e1d2268413f2e2b30e31ed874f41e3336cad46c5147c7ac49738858f16d3f",
+ "tamanho": 51233669,
+ "notas": "- Atualização automática ligada: ele procura versão nova ao abrir e a cada 5 minutos, e troca quando você fecha."
+}
