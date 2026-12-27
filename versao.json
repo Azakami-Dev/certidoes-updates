@@ -1,7 +1,7 @@
 {
- "versao": "1.4.3",
- "arquivo": "InstalarCertidoes-1.4.3.exe",
- "sha256": "e8d6244e15b585beb7dee666286a406195a3f3d46b4a359eab3efe589337d07d",
- "tamanho": 51232076,
- "notas": "- Receita: reconhece o aviso \"Não foi possível concluir a ação para o contribuinte informado\", tenta mais uma vez sozinho e, se\n  repetir, explica o que pode ser e guarda a tela do site como comprovante."
+ "versao": "1.4.4",
+ "arquivo": "InstalarCertidoes-1.4.4.exe",
+ "sha256": "e5d62e88c0967d1dafa7003a5e00f2e146075b73e532a1d4e6a3936dd52da341",
+ "tamanho": 51245286,
+ "notas": "- TRF4: a ajuda fica fixa dentro do programa. Por cima do navegador aparece uma janelinha, que dá para arrastar.\n- Procura o PDF também nas pastas do Chrome, do Edge e do IDM. Cópia repetida é ignorada, e a ordem das certidões não importa.\n- Quando a certidão sai, apaga o comprovante antigo \"NAO LIBERADA\" dela."
 }
