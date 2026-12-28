@@ -1,7 +1,7 @@
 {
- "versao": "1.5.2",
- "arquivo": "InstalarCertidoes-1.5.2.exe",
- "sha256": "e41d12424fccb781d66ad8ab9d38ed55f191c2633b6bb784c4524ada07976365",
- "tamanho": 51242692,
- "notas": "- Mais leve: os enfeites e a gatinha param quando o programa fica atrás de outra janela, e gastam bem menos quando ele está em uso.\n- Se o programa cair ou for encerrado à força, o Windows fecha junto o navegador que ele abriu escondido.\n- TRF4: depois de guardar as duas certidões, o programa fecha as abas do site que ele abriu no navegador comum."
+ "versao": "1.6.0",
+ "arquivo": "InstalarCertidoes-1.6.0.exe",
+ "sha256": "0b41f797faa1a68486932362aae53508bb47ab25d6fe024cfa8c11873abb5bcc",
+ "tamanho": 51250265,
+ "notas": "- Formato novo, \"com senha\": um arquivo só, que pede a senha ao abrir. Quem entrou pode trocar a senha em Configurações.\n- A senha fica dentro do próprio arquivo e em duas cópias no Windows, sempre embaralhada."
 }
